@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "minVersion": "0.7",
+  "package": "net.hosenka.shinobipvpbalanced.mixins",
+  "compatibilityLevel": "JAVA_8",
+  "refmap": "shinobipvpbalanced.refmap.json",
+
+  "mixins": [
+
+  ],
+
+  "client": [],
+  "server": [],
+  "injectors": { "defaultRequire": 1 }
+}

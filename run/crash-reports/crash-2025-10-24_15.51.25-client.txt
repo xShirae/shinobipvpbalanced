@@ -1,0 +1,153 @@
+---- Minecraft Crash Report ----
+// You should try our sister game, Minceraft!
+
+Time: 10/24/25 3:51 PM
+Description: Ticking entity
+
+java.lang.IllegalArgumentException: Cannot get property PropertyInteger{name=level, clazz=class java.lang.Integer, values=[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]} as it does not exist in BlockStateContainer{block=shinobiculinary:kelp, properties=[]}
+	at net.minecraft.block.state.BlockStateContainer$StateImplementation.getValue(BlockStateContainer.java:201)
+	at net.minecraft.block.BlockLiquid.getDepth(BlockLiquid.java:70)
+	at net.minecraft.block.BlockLiquid.getRenderedDepth(BlockLiquid.java:75)
+	at net.minecraft.block.BlockLiquid.getFlow(BlockLiquid.java:158)
+	at net.minecraft.block.BlockLiquid.modifyAcceleration(BlockLiquid.java:206)
+	at net.minecraft.world.World.handleMaterialAcceleration(World.java:2243)
+	at net.minecraft.entity.Entity.handleWaterMovement(Entity.java:1212)
+	at net.minecraft.entity.Entity.onEntityUpdate(Entity.java:467)
+	at net.minecraft.entity.EntityLivingBase.onEntityUpdate(EntityLivingBase.java:226)
+	at net.minecraft.entity.Entity.onUpdate(Entity.java:389)
+	at net.minecraft.entity.EntityLivingBase.onUpdate(EntityLivingBase.java:2096)
+	at net.minecraft.entity.player.EntityPlayer.onUpdate(EntityPlayer.java:234)
+	at net.minecraft.client.entity.EntityPlayerSP.onUpdate(EntityPlayerSP.java:181)
+	at net.minecraft.world.World.updateEntityWithOptionalForce(World.java:1996)
+	at net.minecraft.world.World.updateEntity(World.java:1958)
+	at net.minecraft.world.World.updateEntities(World.java:1762)
+	at net.minecraft.client.Minecraft.runTick(Minecraft.java:1847)
+	at net.minecraft.client.Minecraft.runGameLoop(Minecraft.java:1098)
+	at net.minecraft.client.Minecraft.run(Minecraft.java:398)
+	at net.minecraft.client.main.Main.main(Main.java:118)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at net.minecraft.launchwrapper.Launch.launch(Launch.java:135)
+	at net.minecraft.launchwrapper.Launch.main(Launch.java:28)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at net.minecraftforge.legacydev.Main.start(Main.java:86)
+	at net.minecraftforge.legacydev.MainClient.main(MainClient.java:29)
+
+No Mixin Metadata is found in the Stacktrace.
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Thread: Client thread
+Stacktrace:
+	at net.minecraft.block.state.BlockStateContainer$StateImplementation.getValue(BlockStateContainer.java:201)
+	at net.minecraft.block.BlockLiquid.getDepth(BlockLiquid.java:70)
+	at net.minecraft.block.BlockLiquid.getRenderedDepth(BlockLiquid.java:75)
+	at net.minecraft.block.BlockLiquid.getFlow(BlockLiquid.java:158)
+	at net.minecraft.block.BlockLiquid.modifyAcceleration(BlockLiquid.java:206)
+	at net.minecraft.world.World.handleMaterialAcceleration(World.java:2243)
+	at net.minecraft.entity.Entity.handleWaterMovement(Entity.java:1212)
+	at net.minecraft.entity.Entity.onEntityUpdate(Entity.java:467)
+	at net.minecraft.entity.EntityLivingBase.onEntityUpdate(EntityLivingBase.java:226)
+	at net.minecraft.entity.Entity.onUpdate(Entity.java:389)
+	at net.minecraft.entity.EntityLivingBase.onUpdate(EntityLivingBase.java:2096)
+	at net.minecraft.entity.player.EntityPlayer.onUpdate(EntityPlayer.java:234)
+	at net.minecraft.client.entity.EntityPlayerSP.onUpdate(EntityPlayerSP.java:181)
+	at net.minecraft.world.World.updateEntityWithOptionalForce(World.java:1996)
+	at net.minecraft.world.World.updateEntity(World.java:1958)
+
+-- Entity being ticked --
+Details:
+	Entity Type: null (net.minecraft.client.entity.EntityPlayerSP)
+	Entity ID: 95
+	Entity Name: xShirayuki
+	Entity's Exact location: 445.30, 2.00, -2166.98
+	Entity's Block location: World: (445,2,-2167), Chunk: (at 13,0,9 in 27,-136; contains blocks 432,0,-2176 to 447,255,-2161), Region: (0,-5; contains chunks 0,-160 to 31,-129, blocks 0,0,-2560 to 511,255,-2049)
+	Entity's Momentum: 0.00, -0.02, 0.00
+	Entity's Passengers: []
+	Entity's Vehicle: ~~ERROR~~ NullPointerException: null
+Stacktrace:
+	at net.minecraft.world.World.updateEntities(World.java:1762)
+
+-- Affected level --
+Details:
+	Level name: MpServer
+	All players: 1 total; [EntityPlayerSP['xShirayuki'/95, l='MpServer', x=445.30, y=2.00, z=-2166.98]]
+	Chunk stats: MultiplayerChunkCache: 121, 121
+	Level seed: 0
+	Level generator: ID 01 - flat, ver 0. Features enabled: false
+	Level generator options: 
+	Level spawn location: World: (442,4,-2167), Chunk: (at 10,0,9 in 27,-136; contains blocks 432,0,-2176 to 447,255,-2161), Region: (0,-5; contains chunks 0,-160 to 31,-129, blocks 0,0,-2560 to 511,255,-2049)
+	Level time: 61203 game time, 6469 day time
+	Level dimension: 0
+	Level storage version: 0x00000 - Unknown?
+	Level weather: Rain time: 0 (now: false), thunder time: 0 (now: false)
+	Level game mode: Game mode: creative (ID 1). Hardcore: false. Cheats: false
+	Forced entities: 60 total; [EntitySheep['Sheep'/12, l='MpServer', x=389.77, y=4.00, z=-2197.84], EntityChicken['Chicken'/13, l='MpServer', x=388.83, y=4.00, z=-2178.08], EntitySheep['Sheep'/14, l='MpServer', x=396.77, y=4.00, z=-2181.80], EntityCow['Cow'/15, l='MpServer', x=396.76, y=4.00, z=-2176.02], EntityCow['Cow'/16, l='MpServer', x=384.22, y=4.00, z=-2155.55], EntitySheep['Sheep'/17, l='MpServer', x=385.58, y=4.00, z=-2135.79], EntityCow['Cow'/18, l='MpServer', x=396.82, y=4.00, z=-2143.45], EntityPig['Pig'/19, l='MpServer', x=385.46, y=4.00, z=-2132.72], EntityHorse['Horse'/20, l='MpServer', x=388.18, y=4.00, z=-2113.15], EntityHorse['Horse'/21, l='MpServer', x=387.90, y=4.00, z=-2104.86], EntitySheep['Sheep'/22, l='MpServer', x=412.78, y=4.00, z=-2194.82], EntityChicken['Chicken'/24, l='MpServer', x=406.72, y=4.00, z=-2127.95], EntityPig['Pig'/25, l='MpServer', x=413.63, y=4.00, z=-2103.06], EntitySheep['Sheep'/27, l='MpServer', x=419.78, y=4.00, z=-2214.46], EntityPig['Pig'/28, l='MpServer', x=423.82, y=4.00, z=-2130.74], EntityHorse['Horse'/29, l='MpServer', x=427.90, y=4.00, z=-2118.77], EntitySheep['Sheep'/30, l='MpServer', x=424.78, y=4.00, z=-2109.69], EntityItem['item.tile.chakra_boiler'/31, l='MpServer', x=442.54, y=4.00, z=-2184.35], EntityItem['item.item.soybean_seed'/32, l='MpServer', x=443.27, y=4.00, z=-2183.79], EntityItem['item.item.hoeDiamond'/33, l='MpServer', x=446.51, y=4.00, z=-2179.62], EntityItem['item.item.bucketWater'/34, l='MpServer', x=444.58, y=4.00, z=-2182.22], EntityItem['item.tile.kelp'/35, l='MpServer', x=447.75, y=4.00, z=-2182.74], EntityItem['item.item.rice_seed'/36, l='MpServer', x=445.81, y=4.00, z=-2183.37], EntityItem['item.item.soybean'/37, l='MpServer', x=445.29, y=4.00, z=-2180.73], EntityItem['item.item.redbean'/38, l='MpServer', x=446.97, y=4.00, z=-2181.69], EntityItem['item.item.redbean_seed'/39, l='MpServer', x=447.19, y=4.00, z=-2183.44], EntityItem['item.item.steamed_rice'/40, l='MpServer', x=446.26, y=4.00, z=-2182.11], EntityXPOrb['Experience Orb'/41, l='MpServer', x=446.62, y=4.00, z=-2183.41], EntityXPOrb['Experience Orb'/42, l='MpServer', x=446.23, y=4.00, z=-2182.46], EntityItem['item.tile.kelp'/43, l='MpServer', x=442.13, y=4.00, z=-2163.51], EntityItem['item.tile.kelp'/44, l='MpServer', x=443.88, y=3.00, z=-2167.46], EntityItem['item.tile.kelp'/45, l='MpServer', x=447.88, y=2.00, z=-2166.99], EntityChicken['Chicken'/49, l='MpServer', x=451.27, y=4.00, z=-2227.11], EntitySheep['Sheep'/50, l='MpServer', x=449.85, y=4.00, z=-2219.18], EntityItem['item.tile.chakra_mill'/51, l='MpServer', x=453.24, y=4.00, z=-2183.92], EntityItem['item.item.bucketWater'/52, l='MpServer', x=451.23, y=4.00, z=-2179.43], EntityItem['item.tile.grass'/53, l='MpServer', x=448.36, y=4.00, z=-2180.28], EntityItem['item.item.rice_grain'/54, l='MpServer', x=448.15, y=4.00, z=-2181.13], EntityItem['item.tile.chakra_steamer'/55, l='MpServer', x=448.10, y=4.00, z=-2178.42], EntityXPOrb['Experience Orb'/56, l='MpServer', x=448.80, y=4.00, z=-2184.54], EntityXPOrb['Experience Orb'/57, l='MpServer', x=449.33, y=4.00, z=-2185.27], EntityCow['Cow'/58, l='MpServer', x=458.29, y=4.00, z=-2121.18], EntityPig['Pig'/61, l='MpServer', x=471.19, y=4.00, z=-2222.19], EntityPig['Pig'/62, l='MpServer', x=466.38, y=4.00, z=-2218.71], EntityPig['Pig'/63, l='MpServer', x=471.69, y=4.00, z=-2194.73], EntityChicken['Chicken'/64, l='MpServer', x=473.86, y=4.00, z=-2202.54], EntityItem['item.item.egg'/65, l='MpServer', x=477.08, y=4.00, z=-2203.39], EntityCow['Cow'/66, l='MpServer', x=473.46, y=4.00, z=-2138.78], EntityCow['Cow'/67, l='MpServer', x=479.57, y=4.00, z=-2120.24], EntityPig['Pig'/70, l='MpServer', x=490.08, y=4.00, z=-2200.47], EntitySheep['Sheep'/71, l='MpServer', x=486.28, y=4.00, z=-2205.55], EntityCow['Cow'/75, l='MpServer', x=491.56, y=4.00, z=-2162.21], EntityCow['Cow'/76, l='MpServer', x=490.61, y=4.00, z=-2130.80], EntityHorse['Horse'/77, l='MpServer', x=480.18, y=4.00, z=-2111.46], EntityHorse['Horse'/80, l='MpServer', x=496.86, y=4.00, z=-2133.86], EntityPig['Pig'/81, l='MpServer', x=505.18, y=4.00, z=-2132.25], EntitySheep['Sheep'/82, l='MpServer', x=506.78, y=4.00, z=-2115.45], EntitySheep['Sheep'/83, l='MpServer', x=503.47, y=4.00, z=-2124.12], EntityCow['Cow'/84, l='MpServer', x=499.24, y=4.00, z=-2111.81], EntityPlayerSP['xShirayuki'/95, l='MpServer', x=445.30, y=2.00, z=-2166.98]]
+	Retry entities: 0 total; []
+	Server brand: fml,forge
+	Server type: Integrated singleplayer server
+Stacktrace:
+	at net.minecraft.client.multiplayer.WorldClient.addWorldInfoToCrashReport(WorldClient.java:420)
+	at net.minecraft.client.Minecraft.addGraphicsAndWorldToCrashReport(Minecraft.java:2741)
+	at net.minecraft.client.Minecraft.run(Minecraft.java:419)
+	at net.minecraft.client.main.Main.main(Main.java:118)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at net.minecraft.launchwrapper.Launch.launch(Launch.java:135)
+	at net.minecraft.launchwrapper.Launch.main(Launch.java:28)
+	at sun.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at sun.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:62)
+	at sun.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.lang.reflect.Method.invoke(Method.java:498)
+	at net.minecraftforge.legacydev.Main.start(Main.java:86)
+	at net.minecraftforge.legacydev.MainClient.main(MainClient.java:29)
+
+-- System Details --
+Details:
+	Minecraft Version: 1.12.2
+	Operating System: Windows 11 (amd64) version 10.0
+	Java Version: 1.8.0_462, Amazon.com Inc.
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode), Amazon.com Inc.
+	Memory: 740155256 bytes (705 MB) / 1887436800 bytes (1800 MB) up to 7618953216 bytes (7266 MB)
+	JVM Flags: 0 total; 
+	IntCache: cache: 0, tcache: 0, allocated: 1, tallocated: 14
+	FML: MCP 9.42 Powered by Forge 14.23.5.2855 6 mods loaded, 6 mods active
+	States: 'U' = Unloaded 'L' = Loaded 'C' = Constructed 'H' = Pre-initialized 'I' = Initialized 'J' = Post-initialized 'A' = Available 'D' = Disabled 'E' = Errored
+
+	| State  | ID              | Version      | Source                                                             | Signature |
+	|:------ |:--------------- |:------------ |:------------------------------------------------------------------ |:--------- |
+	| LCHIJA | minecraft       | 1.12.2       | minecraft.jar                                                      | None      |
+	| LCHIJA | mcp             | 9.42         | minecraft.jar                                                      | None      |
+	| LCHIJA | FML             | 8.0.99.99    | forge-1.12.2-14.23.5.2855_mapped_snapshot_20171003-1.12-recomp.jar | None      |
+	| LCHIJA | forge           | 14.23.5.2855 | forge-1.12.2-14.23.5.2855_mapped_snapshot_20171003-1.12-recomp.jar | None      |
+	| LCHIJA | shinobiculinary | 1.0.0        | main                                                               | None      |
+	| LCHIJA | narutomod       | 0.3.1-beta   | ahznbs-naruto-mod-831157-5967126_mapped_snapshot_20171003-1.12.jar | None      |
+
+	Loaded coremods (and transformers): 
+	GL info: ' Vendor: 'NVIDIA Corporation' Version: '4.6.0 NVIDIA 572.16' Renderer: 'NVIDIA GeForce RTX 3070/PCIe/SSE2'
+	Launched Version: ${MC_VERSION}
+	LWJGL: 2.9.4
+	OpenGL: NVIDIA GeForce RTX 3070/PCIe/SSE2 GL version 4.6.0 NVIDIA 572.16, NVIDIA Corporation
+	GL Caps: Using GL 1.3 multitexturing.
+Using GL 1.3 texture combiners.
+Using framebuffer objects because OpenGL 3.0 is supported and separate blending is supported.
+Shaders are available because OpenGL 2.1 is supported.
+VBOs are available because OpenGL 1.5 is supported.
+
+	Using VBOs: Yes
+	Is Modded: Definitely; Client brand changed to 'fml,forge'
+	Type: Client (map_client.txt)
+	Resource Packs: 
+	Current Language: English (US)
+	Profiler Position: N/A (disabled)
+	CPU: 12x AMD Ryzen 5 5600X 6-Core Processor 

@@ -1,0 +1,98 @@
+---- Minecraft Crash Report ----
+// You're mean.
+
+Time: 11/19/25 1:49 AM
+Description: Ticking entity
+
+java.lang.ClassCastException: net.narutomod.entity.EntityLightningArc$Base cannot be cast to net.narutomod.entity.EntityLightningArc
+	at net.narutomod.entity.EntityLightningArc$Base.redirect$zzn000$shinobipvpbalanced$redirectOnStruck(EntityLightningArc.java:536)
+	at net.narutomod.entity.EntityLightningArc$Base.onUpdate(EntityLightningArc.java:283)
+	at net.minecraft.world.World.updateEntityWithOptionalForce(World.java:1996)
+	at net.minecraft.world.WorldServer.updateEntityWithOptionalForce(WorldServer.java:832)
+	at net.minecraft.world.World.updateEntity(World.java:1958)
+	at net.minecraft.world.World.updateEntities(World.java:1762)
+	at net.minecraft.world.WorldServer.updateEntities(WorldServer.java:613)
+	at net.minecraft.server.MinecraftServer.updateTimeLightAndEntities(MinecraftServer.java:767)
+	at net.minecraft.server.MinecraftServer.tick(MinecraftServer.java:668)
+	at net.minecraft.server.integrated.IntegratedServer.tick(IntegratedServer.java:185)
+	at net.minecraft.server.MinecraftServer.run(MinecraftServer.java:526)
+	at java.lang.Thread.run(Thread.java:750)
+
+No Mixin Metadata is found in the Stacktrace.
+
+
+A detailed walkthrough of the error, its code path and all known details is as follows:
+---------------------------------------------------------------------------------------
+
+-- Head --
+Thread: Server thread
+Stacktrace:
+	at net.narutomod.entity.EntityLightningArc$Base.redirect$zzn000$shinobipvpbalanced$redirectOnStruck(EntityLightningArc.java:536)
+	at net.narutomod.entity.EntityLightningArc$Base.onUpdate(EntityLightningArc.java:283)
+	at net.minecraft.world.World.updateEntityWithOptionalForce(World.java:1996)
+	at net.minecraft.world.WorldServer.updateEntityWithOptionalForce(WorldServer.java:832)
+	at net.minecraft.world.World.updateEntity(World.java:1958)
+
+-- Entity being ticked --
+Details:
+	Entity Type: narutomod:lightning_arc (net.narutomod.entity.EntityLightningArc.Base)
+	Entity ID: 4051
+	Entity Name: Lightning Arc
+	Entity's Exact location: 1270.98, 2.12, 604.60
+	Entity's Block location: World: (1270,2,604), Chunk: (at 6,0,12 in 79,37; contains blocks 1264,0,592 to 1279,255,607), Region: (2,1; contains chunks 64,32 to 95,63, blocks 1024,0,512 to 1535,255,1023)
+	Entity's Momentum: 0.00, 0.00, 0.00
+	Entity's Passengers: []
+	Entity's Vehicle: ~~ERROR~~ NullPointerException: null
+Stacktrace:
+	at net.minecraft.world.World.updateEntities(World.java:1762)
+	at net.minecraft.world.WorldServer.updateEntities(WorldServer.java:613)
+
+-- Affected level --
+Details:
+	Level name: New World
+	All players: 1 total; [EntityPlayerMP['xShirayuki'/50, l='New World', x=1270.98, y=1.00, z=604.60]]
+	Chunk stats: ServerChunkCache: 414 Drop: 0
+	Level seed: -1053458942563896152
+	Level generator: ID 01 - flat, ver 0. Features enabled: false
+	Level generator options: 3;minecraft:bedrock,2*minecraft:dirt,minecraft:grass;1;village
+	Level spawn location: World: (546,4,814), Chunk: (at 2,0,14 in 34,50; contains blocks 544,0,800 to 559,255,815), Region: (1,1; contains chunks 32,32 to 63,63, blocks 512,0,512 to 1023,255,1023)
+	Level time: 3633749 game time, 1637 day time
+	Level dimension: 0
+	Level storage version: 0x04ABD - Anvil
+	Level weather: Rain time: 166387 (now: false), thunder time: 70466 (now: false)
+	Level game mode: Game mode: creative (ID 1). Hardcore: false. Cheats: true
+Stacktrace:
+	at net.minecraft.server.MinecraftServer.updateTimeLightAndEntities(MinecraftServer.java:767)
+	at net.minecraft.server.MinecraftServer.tick(MinecraftServer.java:668)
+	at net.minecraft.server.integrated.IntegratedServer.tick(IntegratedServer.java:185)
+	at net.minecraft.server.MinecraftServer.run(MinecraftServer.java:526)
+	at java.lang.Thread.run(Thread.java:750)
+
+-- System Details --
+Details:
+	Minecraft Version: 1.12.2
+	Operating System: Windows 11 (amd64) version 10.0
+	Java Version: 1.8.0_462, Amazon.com Inc.
+	Java VM Version: OpenJDK 64-Bit Server VM (mixed mode), Amazon.com Inc.
+	Memory: 804889832 bytes (767 MB) / 1819279360 bytes (1735 MB) up to 7618953216 bytes (7266 MB)
+	JVM Flags: 0 total; 
+	IntCache: cache: 0, tcache: 0, allocated: 1, tallocated: 14
+	FML: MCP 9.42 Powered by Forge 14.23.5.2855 7 mods loaded, 7 mods active
+	States: 'U' = Unloaded 'L' = Loaded 'C' = Constructed 'H' = Pre-initialized 'I' = Initialized 'J' = Post-initialized 'A' = Available 'D' = Disabled 'E' = Errored
+
+	| State  | ID                 | Version      | Source                                                             | Signature |
+	|:------ |:------------------ |:------------ |:------------------------------------------------------------------ |:--------- |
+	| LCHIJA | minecraft          | 1.12.2       | minecraft.jar                                                      | None      |
+	| LCHIJA | mcp                | 9.42         | minecraft.jar                                                      | None      |
+	| LCHIJA | FML                | 8.0.99.99    | forge-1.12.2-14.23.5.2855_mapped_snapshot_20171003-1.12-recomp.jar | None      |
+	| LCHIJA | forge              | 14.23.5.2855 | forge-1.12.2-14.23.5.2855_mapped_snapshot_20171003-1.12-recomp.jar | None      |
+	| LCHIJA | narutomod          | 0.3.1-beta   | ahznbs-naruto-mod-831157-5967126_mapped_snapshot_20171003-1.12.jar | None      |
+	| LCHIJA | shinobipvpbalanced | 1.2.0        | main                                                               | None      |
+	| LCHIJA | testdummy          | 2.0.5        | MmmMmmMmmMmm-1.12-2.0.5.jar                                        | None      |
+
+	Loaded coremods (and transformers): 
+	GL info: ~~ERROR~~ RuntimeException: No OpenGL context found in the current thread.
+	Profiler Position: N/A (disabled)
+	Player Count: 1 / 8; [EntityPlayerMP['xShirayuki'/50, l='New World', x=1270.98, y=1.00, z=604.60]]
+	Type: Integrated Server (map_client.txt)
+	Is Modded: Definitely; Client brand changed to 'fml,forge'

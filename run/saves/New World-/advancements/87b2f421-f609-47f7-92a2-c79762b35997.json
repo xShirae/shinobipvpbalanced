@@ -1,0 +1,22 @@
+{
+  "narutomod:ninjaachievement": {
+    "criteria": {
+      "ninjaachievement": "2025-11-08 22:59:51 -0500"
+    },
+    "done": true
+  },
+  "minecraft:husbandry/root": {
+    "criteria": {
+      "consumed_item": "2025-11-08 23:00:06 -0500"
+    },
+    "done": true
+  },
+  "minecraft:adventure/adventuring_time": {
+    "criteria": {
+      "forest": "2025-11-08 22:59:24 -0500",
+      "forest_hills": "2025-11-08 23:00:29 -0500",
+      "river": "2025-11-08 23:00:34 -0500"
+    },
+    "done": false
+  }
+}

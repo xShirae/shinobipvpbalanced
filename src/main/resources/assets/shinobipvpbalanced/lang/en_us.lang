@@ -1,0 +1,190 @@
+# ===============================
+# Shinobi Culinary - English (US)
+# ===============================
+
+# Potion Effects
+effect.poison_immunity=Poison Immunity
+
+# ===============================
+# Seeds & Crops
+# ===============================
+item.rice_seed.name=Rice Seed
+item.rice_seed.desc=Plant it in wet soil to grow rice stalks.
+
+item.soybean_seed.name=Soybean Seed
+item.soybean_seed.desc=The beginning of many protein-rich meals.
+
+item.redbean_seed.name=Red Bean Seed
+item.redbean_seed.desc=Grows the sweet beans used in classic desserts.
+
+tile.kelp.name=Kelp
+tile.kelp.desc=Thrives on sand near shallow water. Perfect for chakra infused meals.
+
+# ===============================
+# Base Ingredients
+# ===============================
+item.rice.name=Rice
+item.rice.desc=The staple grain of the shinobi world.
+
+item.rice_flour.name=Rice Flour
+item.rice_flour.desc=Finely milled rice, perfect for sweets and doughs.
+
+item.wheat_flour.name=Wheat Flour
+item.wheat_flour.desc=A versatile flour for breads and noodles.
+
+item.soybean.name=Soybean
+item.soybean.desc=A small bean packed with chakra; rich nutrients.
+
+item.redbean.name=Red Bean
+item.redbean.desc=Sweet and earthy, used in traditional confections.
+
+item.cooked_soybean.name=Cooked Soybean
+item.cooked_soybean.desc=Softened soybeans; ready for further processing.
+
+item.boiled_kelp.name=Boiled Kelp
+item.boiled_kelp.desc=Tender sea kelp boiled to bring out its umami.
+
+item.ground_kelp.name=Ground Kelp
+item.ground_kelp.desc=Fine powder of dried kelp; rich in minerals.
+
+item.ramen_egg.name=Ramen Egg
+item.ramen_egg.desc=A soft-boiled egg infused with chakra broth.
+
+# ===============================
+# Processed Ingredients
+# ===============================
+item.soy_sauce.name=Soy Sauce
+item.soy_sauce.desc=A dark, salty seasoning full of depth and aroma.
+
+item.tofu.name=Tofu
+item.tofu.desc=Soft bean curd that balances strength and serenity.
+
+item.cooked_rice.name=Cooked Rice
+item.cooked_rice.desc=Warm, fluffy rice; comfort in every bite.
+
+item.noodles.name=Noodles
+item.noodles.desc=Elastic strands waiting for the perfect broth.
+
+item.moromi.name=Moromi
+item.moromi.desc=Fermented mash used to craft soy sauce and miso.
+
+# ===============================
+# Finished Foods — **Tooltips now handled dynamically**
+# (so we only keep name keys here)
+# ===============================
+item.dango.name=Dango
+item.mochi.name=Mochi
+item.suika.name=Suika
+item.yokan.name=Yokan
+item.anpan.name=Anpan
+item.daifuku_mochi.name=Daifuku Mochi
+item.zenzai.name=Zenzai
+
+item.okonomiyaki.name=Okonomiyaki
+item.yakisoba.name=Yakisoba
+item.okayu.name=Okayu
+item.onigiri.name=Onigiri
+item.donburi.name=Donburi
+item.tofu_curry.name=Tofu Curry
+item.miso_soup.name=Miso Soup
+item.tofu_soup.name=Tofu Soup
+item.dashi_soup.name=Dashi Soup
+item.ramen.name=Ramen
+
+# ===============================
+# Food Descriptions (used by addInformation)
+# ===============================
+
+item.mochi.desc=§6Sweet Snack§r\n§bRecovers chakra for §f5s.§r\nQuick mid-combat boost.
+item.suika.desc=§6Refreshing Bite§r\n§bRecovers chakra for §f6s.§r\nGood while repositioning.
+item.dango.desc=§6Sugar Energy§r\n§bRecovers chakra for §f6.5s.§r\nShort duel sustain.
+item.anpan.desc=§6Sweet Bread§r\n§bRecovers chakra for §f7s.§r\nStays in the fight slightly longer.
+item.yokan.desc=§6Dense Sweet§r\n§bRecovers chakra for §f7s.§r\nBest pre-engage snack.
+item.zenzai.desc=§6Warm Red Bean Soup§r\n§bRecovers chakra for §f7s.§r\n§aMild comfort regeneration.
+item.daifuku_mochi.desc=§6Premium Sweet§r\n§bRecovers chakra for §f8s.§r\n§aGrants minor survivability.
+
+item.tofu_soup.desc=§6Warm Soup§r\n§bChakra recovers steadily for §f12s.§r\nFor pacing between fights.
+item.dashi_soup.desc=§6Light Broth§r\n§bChakra recovers steadily for §f15s.§r\n§aUseful on long travel.
+item.miso_soup.desc=§6Comfort Soup§r\n§bChakra recovers steadily for §f17s.§r\nIdeal for maintaining stamina.
+
+item.okayu.desc=§6Simple Meal§r\n§bLong chakra recovery for §f22s.§r\nEat between engagements.
+item.onigiri.desc=§6Travel Ration§r\n§bLong chakra recovery for §f25s.§r\nGood for missions.
+item.donburi.desc=§6Hearty Meal§r\n§bChakra recovery for §f30s.§r\n§cSlows movement slightly.
+item.tofu_curry.desc=§6Spiced Meal§r\n§bSustained chakra recovery for §f35s.§r\nStrong prep before raids.
+item.okonomiyaki.desc=§6Full Plate Meal§r\n§bSustained chakra recovery for §f40s.§r\nIdeal before long fights.
+
+item.yakisoba.desc=§6Festival Feast§r\n§aHigh sustained chakra recovery.§r\n§bLasts §f40s§b total.
+item.ramen.desc=§6Enduring Feast§r\n§aVery high sustained chakra recovery.§r\n§bLasts §f50s§b total.
+
+
+# ===============================
+# Custom Drink
+# ===============================
+item.soy_milk.name=Soy Milk
+item.soy_milk.tooltip=A creamy drink that cleanses poison and immune temporarily.
+
+# ===============================
+# Chakra Machines
+# ===============================
+tile.chakra_boiler.name=Chakra Boiler
+tile.chakra_boiler.desc=Press Shift+Right click with an empty hand to infuse chakra. Do the same with a water bucket to add water.
+
+tile.chakra_steamer.name=Chakra Steamer
+tile.chakra_steamer.desc=Press Shift+Right click with an empty hand to infuse chakra. Do the same with a water bucket to add water.
+
+tile.chakra_roller.name=Chakra Roller
+tile.chakra_roller.desc=Press Shift+Right click with an empty hand to infuse chakra.
+
+tile.chakra_mill.name=Chakra Mill
+tile.chakra_mill.desc=Press Shift+Right click with an empty hand to infuse chakra.
+
+container.chakra_boiler=Chakra Boiler
+container.chakra_steamer=Chakra Steamer
+container.chakra_roller=Chakra Roller
+container.chakra_mill=Chakra Mill
+
+# ===============================
+# Creative TAB
+# ===============================
+itemGroup.shinobi_culinary_tab=Shinobi Culinary
+
+# ===============================
+# Chakra Pills (tooltip replaced with functional desc)
+# ===============================
+# Chakra Pill I
+item.chakra_pill_1.name=Chakra Pill I
+item.chakra_pill_1.desc=§aTraining Pill§r Small instant chakra + light regen.
+
+# Chakra Pill II
+item.chakra_pill_2.name=Chakra Pill II
+item.chakra_pill_2.desc=§cSurge Pill§r Large instant chakra + regen for §e10s§r.
+
+# Chakra Pill III
+item.chakra_pill_3.name=Chakra Pill III
+item.chakra_pill_3.desc=§4Forbidden Pill§r Massive chakra surge followed by severe drain.
+
+
+
+# ===============================
+# Potion Effects
+# ===============================
+effect.chakra_regen.name=Chakra Regeneration
+effect.chakra_regen=Chakra Regeneration
+effect.chakra_regen.desc=Gradually restores chakra over time.
+
+effect.chakra_drain.name=Chakra Drain
+effect.chakra_drain=Chakra Drain
+effect.chakra_drain.desc=Rapidly drains chakra from the body.
+
+effect.poison_immunity.name=Poison Immunity
+effect.poison_immunity=Poison Immunity
+effect.poison_immunity.desc=Completely negates poison and removes it each tick.
+
+# ===============================
+# Special Items
+# ===============================
+
+item.ninja_xp_potion.name=Potion of Ninja XP
+item.ninja_xp_potion.tooltip=Consume to gain Ninja XP based on stored essence.
+
+item.chakra_shard.name=Chakra Shard

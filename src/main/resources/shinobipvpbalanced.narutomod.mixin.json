@@ -1,0 +1,36 @@
+{
+  "required": true,
+  "package": "net.hosenka.shinobipvpbalanced.mixins",
+  "refmap": "shinobipvpbalanced.refmap.json",
+  "target": "@env(DEFAULT)",
+  "minVersion": "0.8",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": [
+    "futon.MixinEntityWindBlade",
+    "futon.MixinEntityVacuumWave",
+    "futon.MixinEntityFutonVacuum",
+    "suiton.MixinEntityWaterStream_Redirect",
+    "suiton.MixinEntityWaterStream_NoRemap",
+    "suiton.MixinEntityWaterDragon",
+    "suiton.MixinEntitySuitonShark",
+    "suiton.MixinEntityWaterCanonball",
+    "katon.MixinEntityBigFireball",
+    "katon.MixinEntityFirestream",
+    "katon.MixinEntityFlameSlice",
+    "raiton.MixinLightningArcDamageRouter",
+    "raiton.MixinEntityKirin",
+    "raiton.MixinEntityChidoriEC",
+    "raiton.MixinEntityLightningBeast",
+    "raiton.MixinEntityLightningPanther",
+    "raiton.MixinEntityChakraMode",
+    "doton.MixinEntityEarthSpears",
+    "yooton.MixinEntityMeltingJutsu",
+    "yooton.MixinEntityMagmaBall",
+    "ranton.MixinEntityLaserCircus",
+    "ranton.MixinEntityRantonCloud"
+  ],
+  "client": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
